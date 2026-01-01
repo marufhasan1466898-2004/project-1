@@ -1,0 +1,13 @@
+Fonts used (Google Fonts)
+
+Primary Heading Font:
+- Poppins
+
+Body Font:
+- Inter
+
+Monospace / Stats Font:
+- Fira Code
+
+Loaded in index.html via:
+https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap
